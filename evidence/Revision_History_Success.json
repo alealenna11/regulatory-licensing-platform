@@ -1,0 +1,95 @@
+{
+    "success": true,
+    "count": 4,
+    "application": {
+        "id": "6b167ba97317e6501135ed52",
+        "applicationNumber": "LIC-1796635561689",
+        "businessName": "ABC Food Services Pte Ltd"
+    },
+    "data": [
+        {
+            "_id": "6b17d782f35f06d1340fe924",
+            "application": "6b167ba97317e6501135ed52",
+            "revisionNumber": 4,
+            "submittedBy": {
+                "_id": "6b16580649f1ca7be69103ef",
+                "name": "Test Operator",
+                "email": "operator@test.com"
+            },
+            "changes": [
+                {
+                    "sectionKey": "BUSINESS_INFORMATION",
+                    "field": "businessAddress",
+                    "previousValue": "10 Anson Road, Singapore",
+                    "newValue": "10 Anson Road, Singapore 079903",
+                    "_id": "6b17d782f35f06d1340fe925"
+                }
+            ],
+            "submittedAt": "2026-12-08T10:10:10.532Z",
+            "__v": 0
+        },
+        {
+            "_id": "6b17d1d7ffd1f1cdfe315955",
+            "application": "6b167ba97317e6501135ed52",
+            "revisionNumber": 3,
+            "submittedBy": {
+                "_id": "6b16580649f1ca7be69103ef",
+                "name": "Test Operator",
+                "email": "operator@test.com"
+            },
+            "changes": [
+                {
+                    "sectionKey": "BUSINESS_INFORMATION",
+                    "field": "businessAddress",
+                    "previousValue": "10 Anson Road, Singapore",
+                    "newValue": "10 Anson Road, Singapore 079903",
+                    "_id": "6b17d1d7ffd1f1cdfe315956"
+                }
+            ],
+            "submittedAt": "2026-12-08T09:45:59.203Z",
+            "__v": 0
+        },
+        {
+            "_id": "6b17c9e6a379bea7c560bb33",
+            "application": "6b167ba97317e6501135ed52",
+            "revisionNumber": 2,
+            "submittedBy": {
+                "_id": "6b16580649f1ca7be69103ef",
+                "name": "Test Operator",
+                "email": "operator@test.com"
+            },
+            "changes": [
+                {
+                    "sectionKey": "BUSINESS_INFORMATION",
+                    "field": "businessAddress",
+                    "previousValue": "10 Anson Road, Singapore",
+                    "newValue": "10 Anson Road, Singapore 079903",
+                    "_id": "6b17c9e6a379bea7c560bb34"
+                }
+            ],
+            "submittedAt": "2026-12-08T09:12:06.530Z",
+            "__v": 0
+        },
+        {
+            "_id": "6b16b434459ea8a1e8300128",
+            "application": "6b167ba97317e6501135ed52",
+            "revisionNumber": 1,
+            "submittedBy": {
+                "_id": "6b16580649f1ca7be69103ef",
+                "name": "Test Operator",
+                "email": "operator@test.com"
+            },
+            "changes": [
+                {
+                    "sectionKey": "BUSINESS_INFORMATION",
+                    "field": "businessAddress",
+                    "previousValue": "10 Anson Road, Singapore",
+                    "newValue": "20 Anson Road, Singapore 079912",
+                    "_id": "6b16b434459ea8a1e8300129"
+                }
+            ],
+            "submittedAt": "2026-12-07T13:27:16.330Z",
+            "__v": 0
+        }
+    ]
+}

@@ -1,0 +1,80 @@
+{
+    "success": true,
+    "count": 3,
+    "application": {
+        "id": "6b167ba97317e6501135ed52",
+        "applicationNumber": "LIC-1796635561689",
+        "businessName": "ABC Food Services Pte Ltd"
+    },
+    "data": [
+        {
+            "_id": "6b17d782f35f06d1340fe926",
+            "application": "6b167ba97317e6501135ed52",
+            "performedBy": {
+                "_id": "6b16580649f1ca7be69103ef",
+                "name": "Test Operator",
+                "email": "operator@test.com"
+            },
+            "performedByRole": "OPERATOR",
+            "action": "APPLICATION_RESUBMITTED",
+            "previousStatus": "PENDING_PRE_SITE_RESUBMISSION",
+            "newStatus": "PRE_SITE_RESUBMITTED",
+            "details": {
+                "applicationNumber": "LIC-1796635561689",
+                "sectionKey": "BUSINESS_INFORMATION",
+                "updatedFields": [
+                    "businessAddress"
+                ],
+                "revisionNumber": 4
+            },
+            "performedAt": "2026-12-08T10:10:10.566Z",
+            "__v": 0
+        },
+        {
+            "_id": "6b17d1d7ffd1f1cdfe315957",
+            "application": "6b167ba97317e6501135ed52",
+            "performedBy": {
+                "_id": "6b16580649f1ca7be69103ef",
+                "name": "Test Operator",
+                "email": "operator@test.com"
+            },
+            "performedByRole": "OPERATOR",
+            "action": "APPLICATION_RESUBMITTED",
+            "previousStatus": "PENDING_PRE_SITE_RESUBMISSION",
+            "newStatus": "PRE_SITE_RESUBMITTED",
+            "details": {
+                "applicationNumber": "LIC-1796635561689",
+                "sectionKey": "BUSINESS_INFORMATION",
+                "updatedFields": [
+                    "businessAddress"
+                ],
+                "revisionNumber": 3
+            },
+            "performedAt": "2026-12-08T09:45:59.246Z",
+            "__v": 0
+        },
+        {
+            "_id": "6b17c9e6a379bea7c560bb35",
+            "application": "6b167ba97317e6501135ed52",
+            "performedBy": {
+                "_id": "6b16580649f1ca7be69103ef",
+                "name": "Test Operator",
+                "email": "operator@test.com"
+            },
+            "performedByRole": "OPERATOR",
+            "action": "APPLICATION_RESUBMITTED",
+            "previousStatus": "PENDING_PRE_SITE_RESUBMISSION",
+            "newStatus": "PRE_SITE_RESUBMITTED",
+            "details": {
+                "applicationNumber": "LIC-1796635561689",
+                "sectionKey": "BUSINESS_INFORMATION",
+                "updatedFields": [
+                    "businessAddress"
+                ],
+                "revisionNumber": 2
+            },
+            "performedAt": "2026-12-08T09:12:06.569Z",
+            "__v": 0
+        }
+    ]
+}
