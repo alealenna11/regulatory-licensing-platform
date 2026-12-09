@@ -357,19 +357,35 @@ These limitations are documented explicitly rather than presented as completed f
 
 ## 11. AI Usage
 
-AI assistance was used as a development aid during the implementation and documentation of the MVP. It was not treated as an authoritative source of application logic or as a substitute for testing.
+AI tools were used as development assistants throughout the assessment to support requirements analysis, technical planning, implementation, debugging and documentation. The tools used were ChatGPT, GitHub Copilot and Claude.
+
+AI-generated suggestions were treated as references rather than authoritative solutions. All adopted changes were reviewed and evaluated against the assessment requirements and the existing codebase.
 
 ### Tools and Tasks
 
-ChatGPT was used to assist with:
+ChatGPT was used to support technical problem-solving, code understanding and independent review. Tasks included:
 
 - Understanding unfamiliar TypeScript, React, Express and Mongoose code.
-- Reviewing application workflow and status-transition logic.
+- Reviewing application workflow and status transitions.
 - Investigating implementation errors and debugging issues.
 - Reviewing field-level resubmission validation and revision-history handling.
-- Improving code readability and consistency.
-- Preparing test scenarios and identifying edge cases.
+- Identifying potential role-based access control and server-side validation gaps.
 - Structuring technical documentation and assessment explanations.
+
+GitHub Copilot was used during implementation within the development environment to assist with coding and development tasks. This included:
+
+- Supporting the development and refinement of React and TypeScript components.
+- Assisting with Express backend implementation and API-related code.
+- Suggesting code completions and implementation patterns.
+- Assisting with test implementation and code refinement.
+
+Claude was used to support requirements analysis, technical planning and reasoning about implementation approaches. Tasks included:
+
+- Breaking down assessment requirements into manageable development priorities.
+- Exploring application architecture, data structures and workflow design.
+- Reasoning through application status transitions and role-specific behaviour.
+- Considering edge cases and potential gaps in the implementation.
+- Reviewing technical approaches and identifying areas requiring further consideration.
 
 ### Representative Prompts
 
@@ -384,7 +400,7 @@ Examples of prompts used during development included:
 
 ### Review and Validation of AI Output
 
-AI-generated suggestions were reviewed against the existing codebase, assessment requirements and expected application behaviour before being adopted.
+AI-generated suggestions were not adopted automatically. Before incorporating changes, the relevant code and existing application behaviour were reviewed to ensure that the proposed solution was suitable for the project.
 
 Validation included:
 
@@ -397,13 +413,15 @@ Validation included:
 - Inspecting revision history and audit events.
 - Verifying application and section data consistency through database inspection.
 
-For example, the resubmission service was reviewed and cleaned up to remove temporary diagnostic logging. The resulting implementation was checked using the backend typecheck, automated tests and production build. The resubmission workflow was also manually verified using a controlled application.
+For example, the field-level resubmission implementation was reviewed to ensure that Operators could only update information that had been flagged for correction. The resulting workflow was manually tested using a controlled application, and the stored application and revision records were inspected to verify that the previous and updated values were captured consistently.
 
 ### Limitations of AI Assistance
 
-AI suggestions were not always immediately suitable for the existing codebase. Some suggestions required correction after inspecting the actual source code or runtime behaviour. Where an assumption could not be verified, it was not treated as fact.
+AI suggestions were not always immediately suitable for the existing codebase. Some suggestions required further investigation, correction or adaptation after reviewing the actual source code and runtime behaviour.
 
-AI-generated implementation ideas that would introduce unnecessary complexity or risk destabilising the MVP were not adopted. Final behaviour was determined through the actual implementation and testing results.
+In certain cases, suggested approaches introduced unnecessary complexity or did not align with the existing implementation. These were modified or discarded rather than incorporated without verification.
+
+AI tools helped accelerate development and explore alternative approaches, but the final implementation decisions, code integration, testing and verification remained my responsibility.
 
 ## 12. What I Would Do Next
 
